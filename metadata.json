@@ -1,0 +1,5 @@
+{
+  "name": "Proxmox Commander",
+  "description": "A modern React dashboard for automating Proxmox VM lifecycle, IPAM management, and Tailscale networking via Node.js and Ansible.",
+  "requestFramePermissions": []
+}
